@@ -162,11 +162,11 @@
   const resolveRate = (raw, date) => (raw === 'low' ? lowRateFor(date) : (parseFloat(raw) || 0));
 
   // Pill and footnote copy shared across branches.
-  const PRE1985_NOTE  = 'Pre-1985 asset caught from 1 July 2027 — taxed on the post-2027 gain (market-value basis)';
+  const PRE1985_NOTE  = 'Pre-1985 asset: only the gain after 1 July 2027 is taxed.';
   const BAND_NOTE_PRE1985 = 'Market value is outside the cost base–proceeds range, so treat the split as indicative.';
-  const AFFORDABLE_NOTE = 'Assumes affordable housing for the full ownership period — the 60% discount prorates by days of affordable use.';
-  const ESTATE_NOTE = 'Assumes the asset came from the deceased estate and passes the integrity rules (an SDT needs no estate-asset test), so no 30% minimum tax applies.';
-  const TRUST_MIN_NOTE = 'From 1 July 2028 the trustee pays a 30% minimum tax and an individual beneficiary gets a non-refundable offset for it, so the gain bears at least 30%. A beneficiary with enough tax on other income to use the whole offset pays less. Company beneficiaries get no offset (not modelled).';
+  const AFFORDABLE_NOTE = 'Assumes it was affordable housing the whole time. The extra discount is pro-rated by days.';
+  const ESTATE_NOTE = 'No 30% minimum tax, assuming the asset came from the deceased estate.';
+  const TRUST_MIN_NOTE = 'Trust minimum tax applies from 1 July 2028. A beneficiary with enough tax on other income to use the offset pays less.';
 
   // --- Element refs ---------------------------------------------------------
 
@@ -641,7 +641,7 @@
         refs.inflationField.hidden = true;
         setPostCard({
           title: `Sell on ${dispDateLabel}`,
-          sub: isCompany ? 'Company rate on post 1 July 2027 portion' : 'Discount on post 1 July 2027 portion',
+          sub: 'Gain from 1 July 2027',
           isCurrent: true,
           gain: gross,
           discountLabel: 'Pre 1 July 2027 portion (exempt)',
@@ -930,11 +930,11 @@
       workRow('Indexed cost base',       fmtMoney(sStr.indexedMV)),
     ].join('');
 
-    let rateFootnote = '* Pre 1 July 2027 portion at the entity’s marginal rate (deferred to realisation); post portion at the higher of the marginal rate or 30%.';
+    let rateFootnote = '* Pre 1 July 2027 portion at the marginal rate, post portion at the higher of the marginal rate or 30%.';
     if (estateExempt) {
-      rateFootnote = '* Both portions at the beneficiary’s marginal rate, the pre 1 July 2027 portion deferred to realisation. No 30% minimum applies to a testamentary trust, deceased estate or SDT.';
+      rateFootnote = '* Both portions at the beneficiary’s marginal rate, with no 30% minimum.';
     } else if (trustFloorHit) {
-      rateFootnote = `* Both portions at 30%, the pre 1 July 2027 portion deferred to realisation. ${TRUST_MIN_NOTE}`;
+      rateFootnote = `* Both portions at 30%. ${TRUST_MIN_NOTE}`;
     }
 
     setPostCard({
