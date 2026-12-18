@@ -7,7 +7,7 @@ permalink: /legal/terms/
 toc: true
 ---
 
-_Last updated: 9 November 2026._
+_Last updated: 18 December 2026._
 
 > Adapted from the Common Paper Cloud Service Agreement Standard Terms v2.1 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), modified for Australian law. Published at taxy.au/legal/terms.
 
@@ -119,7 +119,7 @@ _Last updated: 9 November 2026._
 
 **8.3 Applicability.** The limitations and waivers contained in Sections 8.1 (Liability Caps) and 8.2 (Damages Waiver) apply to all liability, whether in tort (including negligence), contract, breach of statutory duty, or otherwise.
 
-**8.4 Exceptions.** The liability cap in Section 8.1.1 does not apply to any Increased Claims. Section 8.1 (Liability Caps) does not apply to any Unlimited Claims. Section 8.2 (Damages Waiver) does not apply to any Increased Claims or a breach of Section 10 (Confidentiality). Nothing in this Agreement will limit, exclude, or restrict a party's liability to the extent prohibited by Applicable Laws.
+**8.4 Exceptions.** The liability cap in Section 8.1.1 does not apply to any Increased Claims. Section 8.1 (Liability Caps) does not apply to any Unlimited Claims. Section 8.2 (Damages Waiver) does not apply to any Increased Claims or a breach of Section 10 (Confidentiality). Nothing in this Agreement will limit, exclude, or restrict a party's liability to the extent prohibited by Applicable Laws. Nothing in this Agreement excludes, restricts, or modifies any consumer guarantee, right, or remedy Customer has under the Australian Consumer Law or any other law that cannot lawfully be excluded. Where Provider's liability for breach of such a guarantee can be limited, it is limited, at Provider's option, to re-supplying the relevant services or paying the cost of having them re-supplied.
 
 
 ## 9. Indemnification
