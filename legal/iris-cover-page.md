@@ -10,9 +10,8 @@ toc: true
 
 _Last updated: 18 December 2026._
 
-If a practice has signed a separate Cover Page with Taxy Pty Ltd that covers Iris, and that agreement
-has not ended, the terms below do not apply to it. Instead, its signed Cover Page applies to its use
-of Iris.
+If a practice has a signed Cover Page with Taxy Pty Ltd that covers Iris and has not ended, that
+signed Cover Page governs its use of Iris instead of this one.
 
 ## Parties
 
@@ -21,7 +20,7 @@ This Agreement is between:
 | | |
 |---|---|
 | **Provider** | **Taxy Pty Ltd** (ABN 33 666 815 890) of Level 7, 88 Phillip Street, Sydney NSW 2000 |
-| **Customer** | The practice whose administrator agrees to this Cover Page in Iris, identified in Iris by its legal name and ABN when it agrees. The person agreeing does so on behalf of the practice, and "Customer" in this Agreement means the practice, not that person. |
+| **Customer** | The practice whose administrator agrees to this Cover Page in Iris, identified by the legal name and ABN given in Iris when it agrees. "Customer" means the practice, not the person who agrees on its behalf. |
 
 ## Using Iris
 
@@ -33,8 +32,8 @@ This Order Form covers using Iris without Fees. Its key business terms are as fo
 | **Cloud Service** | Iris (iris.taxy.au), a cloud-based tax workflow platform for Australian tax and BAS agents. |
 | **Order Date** | The date Customer agrees to this Cover Page in Iris. |
 | **Subscription Period** | **One month** |
-| **Cloud Service Fees** | **None.** Some features of Iris need an Iris Order Form with Fees, which Customer agrees to in Iris under these Framework Terms. Iris says which before Customer uses them.<br><br>**Changes:** Provider may change which features of Iris are available without Fees by giving Customer at least **30 days'** notice. The change applies from the start of the first Subscription Period that begins after the notice period ends. |
-| **Auto-renewal** | Each Subscription Period renews for another month unless either party gives notice of non-renewal before the Non-Renewal Notice Date.<br><br>**Non-Renewal Notice Date:** for Customer, any time before the end of the current Subscription Period; for Provider, at least **30 days** before the end of the current Subscription Period. |
+| **Cloud Service Fees** | **None.** Some features of Iris are available only under an Iris Order Form, which has Fees and which Customer can agree to in Iris under these Framework Terms. Iris shows which features before Customer uses them.<br><br>**Changes:** Provider may change which features of Iris are available without Fees by giving Customer at least **30 days'** notice. The change applies from the first Subscription Period that starts after the notice period ends. |
+| **Auto-renewal** | At the end of each Subscription Period, this Order Form renews automatically for another month, unless either party gives notice of non-renewal before the Non-Renewal Notice Date.<br><br>**Non-Renewal Notice Date:** for Customer, any time before the end of the current Subscription Period; for Provider, at least **30 days** before the end of the current Subscription Period. |
 
 ## Framework Terms
 
@@ -67,9 +66,8 @@ The key legal terms of this Agreement are as follows:
 ## Agreement
 
 By agreeing to this Cover Page in Iris, the person agreeing represents that they are authorised to
-accept this Agreement on behalf of Customer, and Customer agrees to enter into this Agreement.
-Iris records who agreed, in what capacity and when, and the version of this Cover Page, the
-Standard Terms, the Data Processing Agreement and the
-[End User Agreement](/legal/end-user-agreement/) in effect when they agreed.
+do so on behalf of Customer, and Customer enters into this Agreement. Iris records who agreed, in
+what capacity and when, and the versions of this Cover Page, the Standard Terms, the DPA and the
+[End User Agreement](/legal/end-user-agreement/) in effect at that time.
 
 > Adapted from the Common Paper Cloud Service Agreement Cover Page, Terms of Service and Standard Terms v2.1 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), modified for Australian law.

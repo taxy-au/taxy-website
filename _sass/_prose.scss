@@ -72,6 +72,25 @@
 .prose--legal {
   max-width: 820px;
 
+  // The site reset strips list markers everywhere; a legal document needs
+  // them. Bullets for unordered lists, and numbered lists labelled (a), (b)
+  // as Australian drafting labels the parts of a clause (Markdown "1." lists).
+  ul { list-style: disc; }
+  ul ul { list-style: circle; }
+  ol {
+    counter-reset: legal-part;
+    padding-left: 2.25em;
+  }
+  ol > li {
+    position: relative;
+    counter-increment: legal-part;
+    &::before {
+      content: "(" counter(legal-part, lower-alpha) ")";
+      position: absolute;
+      left: -2.25em;
+    }
+  }
+
   // On mobile, reflow wide tables into one stacked card per row instead of a
   // horizontal-scroll strip that clips the right-hand columns. Each cell sits
   // on its own line, labelled with its column header — the labels are copied
