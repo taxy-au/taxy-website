@@ -1,7 +1,11 @@
 ---
 layout: marketing
 ---
-{% include hero.html title=page.heading %}
+{%- comment -%}
+  page.intro (optional): a line under the title saying what the page is. It
+  comes from build-legal.mjs, not the source .md, for a source Iris renders too.
+{%- endcomment -%}
+{% include hero.html title=page.heading subtitle=page.intro %}
 
 <section class="section section--tight">
   <div class="container">
