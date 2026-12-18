@@ -4,6 +4,7 @@ title: "Sub-processors"
 heading: "Sub-processors"
 description: "The sub-processors Taxy engages to provide the Taxy platform, the customer data each processes, and their locations."
 permalink: /legal/subprocessors/
+last_updated: 2026-11-09
 ---
 
 _Last updated: 9 November 2026._

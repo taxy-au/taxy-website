@@ -4,6 +4,7 @@ title: "Iris Cover Page"
 heading: "Iris Cover Page"
 description: "The Cloud Service Agreement Cover Page every practice agrees to in Iris. It holds the Key Terms and the terms for using Iris without fees."
 permalink: /legal/iris-cover-page/
+last_updated: 2026-12-18
 toc: true
 ---
 

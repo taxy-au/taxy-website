@@ -5,6 +5,7 @@ heading: "Iris Order Form"
 description: "The standard Order Form a practice agrees to in Iris when it starts a paid subscription."
 permalink: /legal/iris-order-form/
 intro: "The standard Order Form. Iris fills in the practice's details and price before an administrator agrees."
+last_updated: 2026-12-18
 ---
 
 _Last updated: 18 December 2026._

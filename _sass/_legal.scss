@@ -3,6 +3,194 @@
 // Legal / policy pages — on-page navigation aids and clearer heading hierarchy.
 // Applied on top of .prose / .prose--legal (see _prose.scss).
 
+// Two columns on desktop: the section nav, then the page (the "On this page"
+// list and the prose). One column below $breakpoint-lg, nav first.
+.legal-layout {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  gap: $space-5;
+  align-items: start;
+
+  @media (max-width: $breakpoint-lg) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: $space-3;
+  }
+}
+
+// Section nav — _includes/legal-nav.html, listing _data/legal.yml. A sticky
+// sidebar on desktop; on narrow screens a "Legal documents" disclosure boxed
+// like the "On this page" list that follows it. The include's script keeps the
+// <details> open on desktop, where its toggle is hidden.
+.legal-nav {
+  position: sticky;
+  top: calc(var(--header-height) + #{$space-3});
+  max-height: calc(100vh - var(--header-height) - #{$space-4});
+  overflow-y: auto;
+  font-size: $fs-p-small;
+  line-height: $lh-loose;
+
+  @media (max-width: $breakpoint-lg) {
+    position: static;
+    max-width: 820px;         // match .legal-toc / .prose--legal below it
+    max-height: none;
+    overflow: visible;
+  }
+
+  &__disclosure {
+    @media (max-width: $breakpoint-lg) {
+      background: $color-offwhite;
+      border: 1px solid $color-light-grey;
+      border-radius: $r-md;
+    }
+  }
+
+  &__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-2;
+    min-height: 44px;
+    padding-block: $space-1;
+    cursor: pointer;
+    list-style: none;
+    font-size: $fs-h5;
+    font-weight: $fw-bold;
+    color: $color-nightshade;
+    transition: color $t-fast;
+
+    &::-webkit-details-marker { display: none; }
+    &::marker { content: ''; }
+    &:hover { color: $color-purple; }
+
+    // Inset to line up with the "On this page" box below.
+    @media (max-width: $breakpoint-lg) { padding-inline: $space-4; }
+  }
+
+  // Desktop: the list is always showing, so there's nothing to toggle.
+  @media (min-width: $breakpoint-lg + 1px) {
+    &__disclosure[open] > &__toggle { display: none; }
+  }
+
+  &__chevron {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    color: rgba(37, 29, 49, 0.4);
+    transition: transform $t-fast, color $t-fast;
+  }
+
+  &__toggle:hover &__chevron { color: $color-purple; }
+  &__disclosure[open] &__chevron { transform: rotate(180deg); color: $color-purple; }
+
+  &__body {
+    @media (max-width: $breakpoint-lg) {
+      padding: 0 $space-4 $space-3;
+    }
+  }
+
+  // Back to the hub: the section's own title.
+  &__home {
+    display: inline-block;
+    padding-block: 5px;
+    font-size: $fs-h5;
+    font-weight: $fw-bold;
+    color: $color-nightshade;
+    &:hover { color: $color-purple; }
+  }
+
+  &__group {
+    margin: $space-3 0 $space-1;
+    font-size: $fs-p-small;
+    font-weight: $fw-black;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: $color-nightshade-muted;
+  }
+
+  // A hairline rail down each group; the current page's link carries it in purple.
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-left: 1px solid $color-light-grey;
+
+    a {
+      display: block;
+      margin-left: -1px;
+      padding: 5px 0 5px $space-2;   // ≥24px tap target (WCAG AA)
+      border-left: 2px solid transparent;
+      font-size: $fs-p-small;
+      color: $color-nightshade;
+      transition: color $t-fast, border-color $t-fast;
+
+      &:hover {
+        color: $color-purple;
+        border-left-color: $color-lavender;
+        text-decoration: none;
+      }
+
+      &[aria-current="page"] {
+        color: $color-purple;
+        font-weight: $fw-bold;
+        border-left-color: $color-purple;
+      }
+    }
+  }
+}
+
+// The hub — legal/index.html. Every document from _data/legal.yml, grouped,
+// each with what it is and its "Last updated" date. Rows are hairline-separated
+// like the FAQ list; the width matches .prose--legal.
+.legal-hub {
+  max-width: 820px;
+
+  &__group + &__group { margin-top: $space-6; }
+
+  &__heading {
+    margin: 0 0 $space-2;
+    font-size: 28px;          // matches .prose h2
+    font-weight: $fw-black;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: $color-nightshade;
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__item {
+    padding: $space-3 0;
+    border-top: 1px solid $color-light-grey;
+
+    &:last-child { border-bottom: 1px solid $color-light-grey; }
+  }
+
+  &__title {
+    font-size: 19px;          // matches .faq__q-text
+    font-weight: $fw-bold;
+    line-height: 1.35;
+    color: $color-purple;
+  }
+
+  &__desc {
+    margin-top: $space-1;
+    font-size: 17px;          // matches .faq__a
+    line-height: 1.5;
+    color: $color-nightshade-muted;
+    max-width: 70ch;
+  }
+
+  &__date {
+    margin-top: $space-1;
+    font-size: $fs-p-small;
+    line-height: $lh-loose;
+    color: $color-nightshade-muted;
+  }
+}
+
 // "On this page" table of contents — populated by the inline script in
 // _layouts/legal.html from the rendered h2/h3 headings.
 .legal-toc {

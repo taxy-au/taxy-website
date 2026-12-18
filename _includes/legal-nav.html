@@ -1,0 +1,44 @@
+{%- comment -%}
+  legal-nav.html — the legal section's navigation, on every page with
+  layout: legal. Lists _data/legal.yml by group, marks the current page with
+  aria-current, and links back to the hub at /legal/.
+
+  One <details>: beside the content on desktop, where the script below keeps it
+  open and the CSS hides its toggle; a "Legal documents" disclosure above the
+  content on narrow screens, closed until tapped. Without JS it's a working
+  disclosure at every width. The media query matches $breakpoint-lg in
+  _sass/_legal.scss.
+{%- endcomment -%}
+
+{%- assign legal_groups = site.data.legal | group_by: "group" -%}
+<nav class="legal-nav" aria-label="Legal documents">
+  <details class="legal-nav__disclosure">
+    <summary class="legal-nav__toggle">
+      <span>Legal documents</span>
+      <svg class="legal-nav__chevron" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </summary>
+    <div class="legal-nav__body">
+      <a class="legal-nav__home" href="{{ '/legal/' | relative_url }}">Legal and trust</a>
+      {%- for group in legal_groups %}
+      <p class="legal-nav__group">{{ group.name }}</p>
+      <ul class="legal-nav__list">
+        {%- for doc in group.items %}
+        <li><a href="{{ doc.url | relative_url }}"{% if doc.url == page.url %} aria-current="page"{% endif %}>{{ doc.title }}</a></li>
+        {%- endfor %}
+      </ul>
+      {%- endfor %}
+    </div>
+  </details>
+</nav>
+<script>
+  (function () {
+    var nav = document.querySelector('.legal-nav__disclosure');
+    if (!nav || !window.matchMedia) return;
+    var narrow = window.matchMedia('(max-width: 1024px)');
+    var sync = function () { nav.open = !narrow.matches; };
+    sync();
+    if (narrow.addEventListener) narrow.addEventListener('change', sync);
+  })();
+</script>

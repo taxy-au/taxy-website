@@ -5,19 +5,28 @@ layout: marketing
   page.intro (optional): a line under the title saying what the page is. It
   comes from build-legal.mjs, not the source .md, for a source Iris renders too.
 {%- endcomment -%}
-{% include hero.html title=page.heading subtitle=page.intro %}
+{%- if page.intro -%}
+  {%- assign legal_intro = page.intro | smartify -%}
+{%- else -%}
+  {%- assign legal_intro = nil -%}
+{%- endif -%}
+{% include hero.html title=page.heading subtitle=legal_intro %}
 
 <section class="section section--tight">
-  <div class="container">
-    {% if page.toc %}
-    <nav class="legal-toc" aria-label="On this page" hidden>
-      <p class="legal-toc__title">On this page</p>
-      <ol class="legal-toc__list"></ol>
-    </nav>
-    {% endif %}
+  <div class="container legal-layout">
+    {% include legal-nav.html %}
 
-    <div class="prose prose--legal">
-      {{ content }}
+    <div class="legal-layout__main">
+      {% if page.toc %}
+      <nav class="legal-toc" aria-label="On this page" hidden>
+        <p class="legal-toc__title">On this page</p>
+        <ol class="legal-toc__list"></ol>
+      </nav>
+      {% endif %}
+
+      <div class="prose prose--legal">
+        {{ content }}
+      </div>
     </div>
   </div>
 </section>
@@ -46,8 +55,9 @@ layout: marketing
 
     // Label each table cell with its column header so the CSS can reflow wide
     // tables into stacked cards on mobile (see .prose--legal table styles).
-    // Tables with no header row (e.g. the DPA annex key→value table) are left
-    // unlabelled and simply stack.
+    // Tables with no header row (e.g. the DPA annex and the Iris Cover Page's
+    // key→value tables, written with an empty "| | |" header) are left
+    // unlabelled and simply stack, and their empty header row is hidden.
     if (prose) {
       prose.querySelectorAll('table').forEach(function (table) {
         var headers = Array.prototype.map.call(
@@ -55,6 +65,7 @@ layout: marketing
           function (th) { return th.textContent.trim(); }
         );
         if (!headers.length) return;
+        if (!headers.some(Boolean)) table.querySelector('thead').hidden = true;
         table.querySelectorAll('tbody tr').forEach(function (row) {
           Array.prototype.forEach.call(row.children, function (cell, i) {
             if (headers[i]) cell.setAttribute('data-label', headers[i]);

@@ -4,6 +4,7 @@ title: "Privacy policy"
 heading: "Privacy Policy"
 description: "How Taxy handles personal information across our website and platform — controller and processor roles, AI sub-processors, data residency and your rights."
 permalink: /privacy-policy/
+last_updated: 2026-11-09
 toc: true
 ---
 

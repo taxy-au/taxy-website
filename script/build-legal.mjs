@@ -11,6 +11,9 @@
 // It reads taxy-ops/legal AS CHECKED OUT: whatever branch and uncommitted edits
 // that repo has are what lands here.
 //
+// Adding a document: a page() call below, plus one entry in _data/legal.yml
+// (the legal hub at /legal/ and the section nav on every legal page read it).
+//
 // Usage:   node script/build-legal.mjs
 // Source:  override the source folder with  LEGAL_SRC=/path/to/legal node script/build-legal.mjs
 //          (default: the sibling checkout, ../taxy-ops/legal from this repo's root;
@@ -56,13 +59,31 @@ function fill(text, fields, src) {
   });
 }
 
+// The date on the source's own "_Last updated: D Month YYYY._" line, as ISO,
+// for the last_updated front matter the legal hub lists. The line itself stays
+// in the page body. No line, no field (the hub then shows no date); a line that
+// doesn't parse stops the build rather than publishing a wrong date.
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+  "August", "September", "October", "November", "December"];
+
+function lastUpdated(text, src) {
+  const line = text.match(/^_Last updated: ([^_\n]*)\._[ \t]*$/m);
+  if (!line) return null;
+  const m = line[1].match(/^(\d{1,2}) ([A-Z][a-z]+) (\d{4})$/);
+  const month = m ? MONTHS.indexOf(m[2]) + 1 : 0;
+  const day = m ? Number(m[1]) : 0;
+  if (!month || day < 1 || day > 31) throw new Error(`${src}: can't read the date in "${line[0]}"`);
+  return `${m[3]}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+}
+
 // Front-matter strings are JSON strings, which YAML reads as double-quoted
 // scalars: quotes and backslashes are escaped, everything else is as written.
 const str = (s) => JSON.stringify(s);
 
 // "Last updated" is NOT set here. It lives in the source .md, on its own line
 // immediately after the H1 — one mechanism, one place, in the repo that owns the
-// document. Bump it there when the content changes; this script just carries it.
+// document. Bump it there when the content changes; this script just carries it
+// (and copies its date into last_updated for the hub).
 //
 // opts: toc    — show the "On this page" contents list
 //       intro  — a line under the page title, from the website, not the source
@@ -76,6 +97,7 @@ function page(src, dst, permalink, title, heading, desc, opts = {}) {
   const liquid = text.match(/.*(\{\{|\{%).*/);
   if (liquid) throw new Error(`${src}: Liquid syntax would reach ${dst}: ${liquid[0].trim()}`);
 
+  const date = lastUpdated(text, src);
   const fm =
     "---\n" +
     "layout: legal\n" +
@@ -84,6 +106,7 @@ function page(src, dst, permalink, title, heading, desc, opts = {}) {
     `description: ${str(desc)}\n` +
     `permalink: ${permalink}\n` +
     (opts.intro ? `intro: ${str(opts.intro)}\n` : "") +
+    (date ? `last_updated: ${date}\n` : "") +
     (opts.toc ? "toc: true\n" : "") +
     "---\n\n";
   const out = join(DST, dst);

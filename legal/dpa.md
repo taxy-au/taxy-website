@@ -4,6 +4,7 @@ title: "Data Processing Agreement"
 heading: "Data Processing Agreement"
 description: "How Taxy processes Customer Personal Data as a processor or sub-processor under the Privacy Act, the APPs, and (where applicable) European data protection law."
 permalink: /legal/dpa/
+last_updated: 2026-11-09
 toc: true
 ---
 
