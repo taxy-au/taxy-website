@@ -15,33 +15,33 @@
 
 - title: Iris Cover Page
   url: /legal/iris-cover-page/
-  group: Agreements for practices
-  description: The agreement every practice accepts in Iris. It sets the Key Terms and covers using Iris without fees.
+  group: Agreements
+  description: Every practice agrees to this in Iris when it first connects to the ATO, covering the Key Terms and using Iris without fees.
 
 - title: Iris Order Form
   url: /legal/iris-order-form/
-  group: Agreements for practices
-  description: What a practice agrees to in Iris when it starts paying. It sets the price per client, the 12-month term and how to cancel.
+  group: Agreements
+  description: What a practice agrees to when it starts paying for Iris, including the price per client, the 12-month subscription and how to end it.
 
 - title: Cloud Service Agreement — Standard Terms
   url: /legal/terms/
-  group: Agreements for practices
-  description: The contract between Taxy and a practice using our products. Every Cover Page and Order Form includes it.
+  group: Agreements
+  description: The main contract between Taxy and every practice that uses our products.
 
 - title: Data Processing Agreement
   url: /legal/dpa/
-  group: Agreements for practices
-  description: How Taxy handles the personal information a practice puts into our products. It forms part of every practice's agreement.
+  group: Agreements
+  description: How we process the personal information practices put into our products, as part of every practice's agreement.
 
 - title: End User Agreement
   url: /legal/end-user-agreement/
-  group: Agreements for practices
-  description: The rules for each person who signs in to app.taxy.au or Iris, whether practice staff or an invited client.
+  group: Agreements
+  description: Terms for each person who signs in to app.taxy.au or Iris, whether practice staff or an invited client.
 
 - title: Privacy Policy
   url: /privacy-policy/
   group: Privacy and security
-  description: How Taxy collects, uses and protects personal information, on this website and in our products.
+  description: How we collect, use and protect personal information, on this website and in our products.
 
 - title: Security
   url: /security/
@@ -51,14 +51,14 @@
 - title: Sub-processors
   url: /legal/subprocessors/
   group: Privacy and security
-  description: The services that process customer data for Taxy, what each one handles and where it is.
+  description: The services that process customer data for us, what each handles and where.
 
 - title: Website Terms of Use
   url: /terms/
   group: This website
-  description: The terms for using this website, taxy.au. Using our products is covered by the agreements above.
+  description: Terms for using taxy.au. Our products are covered by the agreements above.
 
 - title: Data attributions
   url: /legal/attributions/
   group: This website
-  description: The credits owed for the public data our products use, from the TPB Public Register and ABN Lookup.
+  description: Credits for the public data our products use, from the TPB Public Register and ABN Lookup.

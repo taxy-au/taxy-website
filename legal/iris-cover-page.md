@@ -38,12 +38,15 @@ This Order Form covers using Iris without Fees. Its key business terms are as fo
 
 ## Framework Terms
 
-The Framework Terms have 2 parts: (1) the Key Terms below (including any attached or referenced
-policies and documents) and (2) the Taxy Cloud Service Agreement Standard Terms v2.1, available at
-[taxy.au/legal/terms](/legal/terms/) and incorporated by reference. If there is any
-inconsistency between the parts of the Framework Terms, the Key Terms will control over the
-Standard Terms. Capitalised words have the meanings or descriptions given in the Cover Page or
-Standard Terms.
+The Framework Terms have two parts:
+
+1. the Key Terms below, including any policies and documents attached to or referenced in them; and
+2. the Taxy Cloud Service Agreement Standard Terms v2.1, available at
+   [taxy.au/legal/terms](/legal/terms/) and incorporated by reference.
+
+If the two parts are inconsistent, the Key Terms control over the Standard Terms.
+
+Capitalised words have the meanings or descriptions given in this Cover Page or the Standard Terms.
 
 ## Key Terms
 
@@ -51,7 +54,7 @@ The key legal terms of this Agreement are as follows:
 
 | | |
 |---|---|
-| **Effective Date** | The date Customer first agrees to this Cover Page in Iris — the same as the Order Date. |
+| **Effective Date** | The date Customer first agrees to this Cover Page in Iris, which is also the Order Date. |
 | **Governing Law** | The laws of New South Wales |
 | **Chosen Courts** | The courts (whether state, federal, or otherwise) located in New South Wales |
 | **Covered Claims** | **Provider Covered Claims:** Any action, proceeding, or claim that the Cloud Service, when used by Customer according to the terms of the Agreement, violates, misappropriates, or otherwise infringes upon anyone else's intellectual property or other proprietary rights.<br><br>**Customer Covered Claims:** Any action, proceeding, or claim that (1) the Customer Content, when used according to the terms of the Agreement, violates, misappropriates, or otherwise infringes upon anyone else's intellectual property or other proprietary rights; or (2) results from Customer's breach or alleged breach of Section 2.1 (Restrictions on Customer). |

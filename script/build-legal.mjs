@@ -140,11 +140,12 @@ try {
     {
       intro: "The standard Order Form. Iris fills in the practice's details and price before an administrator agrees.",
       fields: {
-        CUSTOMER_LEGAL_NAME: "[practice's legal name]",
+        // "Customer" is the document's defined term, so the placeholder uses it.
+        CUSTOMER_LEGAL_NAME: "[Customer's legal name]",
         CUSTOMER_ABN: "[ABN]",
-        BASE_ALLOCATION: "[number of]",
+        BASE_ALLOCATION: "[number]",
         PRICE_PER_CLIENT: "[price]",
-        // The row goes on "— the date payment is set up in Iris …", so "[date]"
+        // The row goes on ", the date payment is set up in Iris …", so "[date]"
         // rather than repeating that.
         ORDER_DATE: "[date]",
       },
