@@ -4,11 +4,11 @@ title: "Cloud Service Agreement — Standard Terms"
 heading: "Cloud Service Agreement — Standard Terms"
 description: "Taxy's Cloud Service Agreement Standard Terms (v2.1, AU), governing use of the Taxy platform."
 permalink: /legal/terms/
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 toc: true
 ---
 
-_Last updated: 18 December 2026._
+_Last updated: 21 December 2026._
 
 > Adapted from the Common Paper Cloud Service Agreement Standard Terms v2.1 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), modified for Australian law. Published at taxy.au/legal/terms.
 
@@ -115,6 +115,8 @@ _Last updated: 18 December 2026._
 **8.1.1** Except as provided in Section 8.4 (Exceptions), each party's total cumulative liability for all claims arising out of or relating to this Agreement will not be more than the General Cap Amount.
 
 **8.1.2** If there are Increased Claims, each party's total cumulative liability for all Increased Claims arising out of or relating to this Agreement will not be more than the Increased Cap Amount.
+
+**8.1.3** The General Cap Amount and the Increased Cap Amount each apply once across the Framework Terms and every Order Form governed by them, not once for each Order Form. In Sections 8.1.1 and 8.1.2, "this Agreement" means the Framework Terms and all of those Order Forms, taken together. An Order Form changes this only if it says so expressly.
 
 **8.2 Damages Waiver.** Except as provided in Section 8.4 (Exceptions), under no circumstances will either party be liable to the other for lost profits or revenues (whether direct or indirect), or for consequential, special, indirect, exemplary, punitive, or incidental damages relating to this Agreement, even if the party is informed of the possibility of this type of damage in advance.
 
