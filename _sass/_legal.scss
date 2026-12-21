@@ -276,6 +276,15 @@
     padding-top: 0;
     border-top: 0;
   }
+
+  // A document that opens straight into its first section (the Iris pages)
+  // keeps that heading with the "Last updated" line: no hairline and a
+  // paragraph's gap, so the date doesn't float between title and section.
+  > p:first-child:has(> em:only-child) + h2 {
+    margin-top: $space-4;
+    padding-top: 0;
+    border-top: 0;
+  }
 }
 
 // Floating back-to-top button — revealed by the inline script after scrolling.

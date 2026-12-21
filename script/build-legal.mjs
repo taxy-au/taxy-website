@@ -145,10 +145,8 @@ try {
         CUSTOMER_ABN: "[ABN]",
         BASE_ALLOCATION: "[number]",
         PRICE_PER_CLIENT: "[price]",
-        // The row goes on ", the date payment is set up in Iris …", so "[date]"
-        // rather than repeating that.
-        ORDER_DATE: "[date]",
       },
+      toc: true,
     });
 
   page("standard-terms.md", "legal/terms.md", "/legal/terms/",
