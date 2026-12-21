@@ -143,10 +143,9 @@
 
 // The hub — legal/index.html. Every document from _data/legal.yml, grouped,
 // each with what it is and its "Last updated" date. Rows are hairline-separated
-// like the FAQ list; the width matches .prose--legal.
+// like the FAQ list and run the container's full width, so each one-sentence
+// description fits on one line on a desktop screen.
 .legal-hub {
-  max-width: 820px;
-
   &__group + &__group { margin-top: $space-6; }
 
   &__heading {
@@ -183,7 +182,6 @@
     font-size: 17px;          // matches .faq__a
     line-height: 1.5;
     color: $color-nightshade-muted;
-    max-width: 70ch;
     text-wrap: pretty;        // no one-word last line
   }
 
