@@ -29,7 +29,7 @@ The key business terms of this Order Form are as follows:
 | **Cloud Service** | Iris (iris.taxy.au), a cloud-based tax workflow platform for Australian tax and BAS agents. |
 | **Order Date** | The Effective Date |
 | **Subscription Period** | **One month** |
-| **Cloud Service Fees** | **None.** Some features of Iris are available only with a paid subscription, which Customer can start in Iris by agreeing to an [Iris Order Form](/legal/iris-order-form/). Iris marks which features those are.<br><br>**Changes:** Provider may change which features of Iris are available without Fees by giving Customer at least **30 days'** notice. The change applies from the first Subscription Period that starts after the notice period ends. |
+| **Cloud Service Fees** | **None.** Some features of Iris are available only with a paid subscription, which Customer can start in Iris by agreeing to an [Iris Order Form](/legal/iris-order-form/).<br><br>**Changes:** Provider may change which features of Iris are available without Fees by giving Customer at least **30 days'** notice. The change applies from the first Subscription Period that starts after the notice period ends. |
 | **Auto-renewal** | At the end of each Subscription Period, this Order Form renews automatically for another Subscription Period, unless either party gives notice of non-renewal before the Non-Renewal Notice Date.<br><br>**Non-Renewal Notice Date:** For Customer, any time before the end of the current Subscription Period. For Provider, at least **30 days** before the end of the current Subscription Period. |
 
 ## Framework Terms
