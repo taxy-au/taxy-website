@@ -85,10 +85,13 @@ const str = (s) => JSON.stringify(s);
 // document. Bump it there when the content changes; this script just carries it
 // (and copies its date into last_updated for the hub).
 //
-// opts: toc    — show the "On this page" contents list
-//       fields — { TOKEN: "[placeholder]" } for the source's {{TOKEN}} fill fields
-// The line under each page's title is its _data/legal.yml description, which
-// the legal layout reads; nothing here sets it.
+// opts: toc      — show the "On this page" contents list
+//       fields   — { TOKEN: "[placeholder]" } for the source's {{TOKEN}} fill fields
+//       subtitle — for a page outside the legal section (Security): it has no
+//                  _data/legal.yml entry and no section nav, so its line under
+//                  the title comes from here
+// The line under a legal page's title is its _data/legal.yml description,
+// which the legal layout reads.
 function page(src, dst, permalink, title, heading, desc, opts = {}) {
   let text = body(readFileSync(join(SRC, src), "utf8"));
   if (opts.fields) text = fill(text, opts.fields, src);
@@ -107,6 +110,7 @@ function page(src, dst, permalink, title, heading, desc, opts = {}) {
     `permalink: ${permalink}\n` +
     (date ? `last_updated: ${date}\n` : "") +
     (opts.toc ? "toc: true\n" : "") +
+    (opts.subtitle ? `subtitle: ${str(opts.subtitle)}\nlegal_nav: false\n` : "") +
     "---\n\n";
   const out = join(DST, dst);
   mkdirSync(dirname(out), { recursive: true });
@@ -122,7 +126,10 @@ try {
 
   page("security.md", "security.md", "/security/",
     "Security", "Security at Taxy",
-    "How Taxy protects your clients' data — Australian data residency, encryption in transit and at rest, MFA and limited access, and our ISMS.");
+    "How Taxy protects your clients' data — Australian data residency, encryption in transit and at rest, MFA and limited access, and our ISMS.",
+    // Its own page, not part of the legal section: the security and trust
+    // page, where ISO 27001 certification goes once the audit is done.
+    { subtitle: "Where your clients' data is stored and how we protect it." });
 
   page("website-terms-of-use.md", "terms.md", "/terms/",
     "Website Terms of Use", "Website Terms of Use",

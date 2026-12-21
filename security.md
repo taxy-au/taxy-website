@@ -5,6 +5,8 @@ heading: "Security at Taxy"
 description: "How Taxy protects your clients' data — Australian data residency, encryption in transit and at rest, MFA and limited access, and our ISMS."
 permalink: /security/
 last_updated: 2026-11-09
+subtitle: "Where your clients' data is stored and how we protect it."
+legal_nav: false
 ---
 
 _Last updated: 9 November 2026._

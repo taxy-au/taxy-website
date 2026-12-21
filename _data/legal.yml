@@ -15,6 +15,9 @@
 #
 # The hub's "Last updated" date isn't kept here: it reads the page's
 # last_updated, which build-legal.mjs takes from the source's own line.
+#
+# Security (/security/) is not here: it is its own page, the security and trust
+# page, linked from the footer, not part of the legal section.
 
 - title: Iris Cover Page
   url: /legal/iris-cover-page/
@@ -43,17 +46,12 @@
 
 - title: Privacy Policy
   url: /privacy-policy/
-  group: Privacy and security
+  group: Privacy
   description: How we collect, use and protect personal information on our website and in our products.
-
-- title: Security
-  url: /security/
-  group: Privacy and security
-  description: Where your clients' data is stored and how we protect it.
 
 - title: Sub-processors
   url: /legal/subprocessors/
-  group: Privacy and security
+  group: Privacy
   description: The third-party services that process customer data for us, with what each one handles and where.
 
 - title: Website Terms of Use

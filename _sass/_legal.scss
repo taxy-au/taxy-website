@@ -15,6 +15,9 @@
     grid-template-columns: minmax(0, 1fr);
     gap: $space-3;
   }
+
+  // A page outside the legal section (Security): no section nav.
+  &--single { grid-template-columns: minmax(0, 1fr); }
 }
 
 // Section nav — _includes/legal-nav.html, listing _data/legal.yml. A sticky

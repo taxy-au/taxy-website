@@ -5,10 +5,13 @@ layout: marketing
   The line under the title is the page's description in _data/legal.yml, the
   same line the hub lists, so every legal page has one and the two never
   differ. It lives on the website, not in the source .md, because Iris renders
-  some sources too.
+  some sources too. A page outside the legal section (Security) sets
+  page.subtitle and legal_nav: false instead: no section nav, one column.
 {%- endcomment -%}
 {%- assign legal_entry = site.data.legal | where: "url", page.url | first -%}
-{%- if legal_entry -%}
+{%- if page.subtitle -%}
+  {%- assign legal_intro = page.subtitle | smartify -%}
+{%- elsif legal_entry -%}
   {%- assign legal_intro = legal_entry.description | smartify -%}
 {%- else -%}
   {%- assign legal_intro = nil -%}
@@ -16,8 +19,8 @@ layout: marketing
 {% include hero.html title=page.heading subtitle=legal_intro modifier="document" %}
 
 <section class="section section--tight">
-  <div class="container legal-layout">
-    {% include legal-nav.html %}
+  <div class="container legal-layout{% if page.legal_nav == false %} legal-layout--single{% endif %}">
+    {% unless page.legal_nav == false %}{% include legal-nav.html %}{% endunless %}
 
     <div class="legal-layout__main">
       {% if page.toc %}
