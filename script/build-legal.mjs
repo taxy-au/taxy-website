@@ -86,9 +86,9 @@ const str = (s) => JSON.stringify(s);
 // (and copies its date into last_updated for the hub).
 //
 // opts: toc    — show the "On this page" contents list
-//       intro  — a line under the page title, from the website, not the source
-//                (for a source that Iris renders too, so it can't carry it)
 //       fields — { TOKEN: "[placeholder]" } for the source's {{TOKEN}} fill fields
+// The line under each page's title is its _data/legal.yml description, which
+// the legal layout reads; nothing here sets it.
 function page(src, dst, permalink, title, heading, desc, opts = {}) {
   let text = body(readFileSync(join(SRC, src), "utf8"));
   if (opts.fields) text = fill(text, opts.fields, src);
@@ -105,7 +105,6 @@ function page(src, dst, permalink, title, heading, desc, opts = {}) {
     `heading: ${str(heading)}\n` +
     `description: ${str(desc)}\n` +
     `permalink: ${permalink}\n` +
-    (opts.intro ? `intro: ${str(opts.intro)}\n` : "") +
     (date ? `last_updated: ${date}\n` : "") +
     (opts.toc ? "toc: true\n" : "") +
     "---\n\n";
@@ -117,7 +116,7 @@ function page(src, dst, permalink, title, heading, desc, opts = {}) {
 
 try {
   page("privacy-policy.md", "privacy-policy.md", "/privacy-policy/",
-    "Privacy policy", "Privacy Policy",
+    "Privacy Policy", "Privacy Policy",
     "How Taxy handles personal information across our website and platform — controller and processor roles, AI sub-processors, data residency and your rights.",
     { toc: true });
 
@@ -126,7 +125,7 @@ try {
     "How Taxy protects your clients' data — Australian data residency, encryption in transit and at rest, MFA and limited access, and our ISMS.");
 
   page("website-terms-of-use.md", "terms.md", "/terms/",
-    "Website terms of use", "Website Terms of Use",
+    "Website Terms of Use", "Website Terms of Use",
     "The terms governing use of the taxy.au marketing website. Use of the Taxy platform is governed separately by our Cloud Service Agreement.");
 
   page("iris-cover-page.md", "legal/iris-cover-page.md", "/legal/iris-cover-page/",
@@ -138,7 +137,6 @@ try {
     "Iris Order Form", "Iris Order Form",
     "The standard Order Form a practice agrees to in Iris when it starts a paid subscription.",
     {
-      intro: "The standard Order Form. Iris fills in the practice's details and price before an administrator agrees.",
       fields: {
         // "Customer" is the document's defined term, so the placeholder uses it.
         CUSTOMER_LEGAL_NAME: "[Customer's legal name]",
@@ -150,12 +148,13 @@ try {
     });
 
   page("standard-terms.md", "legal/terms.md", "/legal/terms/",
-    "Cloud Service Agreement — Standard Terms", "Cloud Service Agreement — Standard Terms",
+    // A no-break space keeps the dash at the end of the title's first line.
+    "Cloud Service Agreement — Standard Terms", "Cloud Service Agreement\u00a0— Standard Terms",
     "Taxy's Cloud Service Agreement Standard Terms (v2.1, AU), governing use of the Taxy platform.",
     { toc: true });
 
   page("end-user-agreement.md", "legal/end-user-agreement.md", "/legal/end-user-agreement/",
-    "End user agreement", "End User Agreement",
+    "End User Agreement", "End User Agreement",
     "The agreement for everyone who logs in to app.taxy.au and iris.taxy.au — firm staff and invited clients — covering acceptable use and account security.",
     { toc: true });
 
@@ -169,7 +168,7 @@ try {
     "The sub-processors Taxy engages to provide the Taxy platform, the customer data each processes, and their locations.");
 
   page("data-attributions.md", "legal/attributions.md", "/legal/attributions/",
-    "Data attributions", "Data Attributions",
+    "Data Attributions", "Data Attributions",
     "Third-party data used in Taxy products and the licence attribution each source requires — the TPB Public Register and the ABN Lookup web services.");
 } catch (err) {
   console.error(`build-legal: ${err.message}`);

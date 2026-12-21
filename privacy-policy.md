@@ -1,6 +1,6 @@
 ---
 layout: legal
-title: "Privacy policy"
+title: "Privacy Policy"
 heading: "Privacy Policy"
 description: "How Taxy handles personal information across our website and platform — controller and processor roles, AI sub-processors, data residency and your rights."
 permalink: /privacy-policy/

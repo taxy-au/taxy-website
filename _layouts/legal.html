@@ -2,15 +2,18 @@
 layout: marketing
 ---
 {%- comment -%}
-  page.intro (optional): a line under the title saying what the page is. It
-  comes from build-legal.mjs, not the source .md, for a source Iris renders too.
+  The line under the title is the page's description in _data/legal.yml, the
+  same line the hub lists, so every legal page has one and the two never
+  differ. It lives on the website, not in the source .md, because Iris renders
+  some sources too.
 {%- endcomment -%}
-{%- if page.intro -%}
-  {%- assign legal_intro = page.intro | smartify -%}
+{%- assign legal_entry = site.data.legal | where: "url", page.url | first -%}
+{%- if legal_entry -%}
+  {%- assign legal_intro = legal_entry.description | smartify -%}
 {%- else -%}
   {%- assign legal_intro = nil -%}
 {%- endif -%}
-{% include hero.html title=page.heading subtitle=legal_intro %}
+{% include hero.html title=page.heading subtitle=legal_intro modifier="document" %}
 
 <section class="section section--tight">
   <div class="container legal-layout">

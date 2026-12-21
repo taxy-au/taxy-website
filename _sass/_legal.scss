@@ -181,6 +181,7 @@
     line-height: 1.5;
     color: $color-nightshade-muted;
     max-width: 70ch;
+    text-wrap: pretty;        // no one-word last line
   }
 
   &__date {
@@ -244,6 +245,16 @@
     a { display: inline-block; padding-block: 5px; }
   }
 }
+
+// The legal section's page titles are document titles, not marketing
+// headlines: the brand H1 (52px, brand.md § Typography) rather than the hero's
+// display size, so a long name like "Cloud Service Agreement — Standard Terms"
+// takes two lines, not three.
+.hero--document .hero__title {
+  font-size: clamp(34px, 6vw, $fs-h1);
+  line-height: 1;
+}
+.hero--document .hero__subtitle { text-wrap: pretty; }
 
 // Clearer heading hierarchy so long contracts scan at a glance.
 .prose--legal {
