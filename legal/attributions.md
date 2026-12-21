@@ -1,9 +1,10 @@
 ---
 layout: legal
-title: "Data attributions"
+title: "Data Attributions"
 heading: "Data Attributions"
 description: "Third-party data used in Taxy products and the licence attribution each source requires — the TPB Public Register and the ABN Lookup web services."
 permalink: /legal/attributions/
+last_updated: 2026-09-03
 ---
 
 _Last updated: 3 September 2026._

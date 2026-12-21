@@ -1,9 +1,10 @@
 ---
 layout: legal
-title: "End user agreement"
+title: "End User Agreement"
 heading: "End User Agreement"
-description: "The agreement for everyone who logs in to app.taxy.au and iris.taxy.au — firm staff and invited clients — covering acceptable use and account security."
+description: "The agreement for everyone who logs in to our products — firm staff and invited clients — covering acceptable use and account security."
 permalink: /legal/end-user-agreement/
+last_updated: 2026-11-09
 toc: true
 ---
 

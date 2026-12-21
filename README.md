@@ -2,9 +2,17 @@
 
 Static mirror of https://taxy.au (originally WordPress + Elementor) served as a Jekyll site.
 
-The legal pages (`privacy-policy.md`, `security.md`, `terms.md` and `legal/`) are generated
+The legal pages (`privacy-policy.md`, `security.md`, `terms.md` and `legal/*.md`) are generated
 from `taxy-ops/legal` by `node script/build-legal.mjs`, which reads that repo as checked out.
-Edit the source there and re-run it; never edit the generated pages here.
+Edit the source there and re-run it; never edit the generated pages here. From a worktree, point
+it at the source with `LEGAL_SRC=~/code/taxy/taxy-ops/legal`. It stops without writing a page if
+any `{{` or `{%` would reach Jekyll (Liquid renders them as nothing).
+
+The legal section reads one list, `_data/legal.yml`: the hub at `/legal/` (`legal/index.html`,
+hand-written) and the section nav on every legal page (`_includes/legal-nav.html`). Adding a
+document is a `page()` call in `build-legal.mjs` plus one entry there. The hub's dates are each
+page's `last_updated`, which `build-legal.mjs` takes from the source's "Last updated" line.
+Never change a legal page's URL: signed and click-through agreements incorporate them by URL.
 
 ## Run locally
 

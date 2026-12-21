@@ -1,13 +1,14 @@
 ---
 layout: legal
 title: "Cloud Service Agreement — Standard Terms"
-heading: "Cloud Service Agreement — Standard Terms"
-description: "Taxy's Cloud Service Agreement Standard Terms (v2.1, AU), governing use of the Taxy platform."
+heading: "Cloud Service Agreement — Standard Terms"
+description: "Taxy's Cloud Service Agreement Standard Terms (v2.1, AU), governing use of our products."
 permalink: /legal/terms/
+last_updated: 2026-12-21
 toc: true
 ---
 
-_Last updated: 9 November 2026._
+_Last updated: 21 December 2026._
 
 > Adapted from the Common Paper Cloud Service Agreement Standard Terms v2.1 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), modified for Australian law. Published at taxy.au/legal/terms.
 
@@ -115,11 +116,13 @@ _Last updated: 9 November 2026._
 
 **8.1.2** If there are Increased Claims, each party's total cumulative liability for all Increased Claims arising out of or relating to this Agreement will not be more than the Increased Cap Amount.
 
+**8.1.3** The General Cap Amount and the Increased Cap Amount each apply once across the Framework Terms and every Order Form governed by them, not once for each Order Form. In Sections 8.1.1 and 8.1.2, "this Agreement" means the Framework Terms and all of those Order Forms, taken together. An Order Form changes this only if it says so expressly.
+
 **8.2 Damages Waiver.** Except as provided in Section 8.4 (Exceptions), under no circumstances will either party be liable to the other for lost profits or revenues (whether direct or indirect), or for consequential, special, indirect, exemplary, punitive, or incidental damages relating to this Agreement, even if the party is informed of the possibility of this type of damage in advance.
 
 **8.3 Applicability.** The limitations and waivers contained in Sections 8.1 (Liability Caps) and 8.2 (Damages Waiver) apply to all liability, whether in tort (including negligence), contract, breach of statutory duty, or otherwise.
 
-**8.4 Exceptions.** The liability cap in Section 8.1.1 does not apply to any Increased Claims. Section 8.1 (Liability Caps) does not apply to any Unlimited Claims. Section 8.2 (Damages Waiver) does not apply to any Increased Claims or a breach of Section 10 (Confidentiality). Nothing in this Agreement will limit, exclude, or restrict a party's liability to the extent prohibited by Applicable Laws.
+**8.4 Exceptions.** The liability cap in Section 8.1.1 does not apply to any Increased Claims. Section 8.1 (Liability Caps) does not apply to any Unlimited Claims. Section 8.2 (Damages Waiver) does not apply to any Increased Claims or a breach of Section 10 (Confidentiality). Nothing in this Agreement will limit, exclude, or restrict a party's liability to the extent prohibited by Applicable Laws. Nothing in this Agreement excludes, restricts, or modifies any consumer guarantee, right, or remedy Customer has under the Australian Consumer Law or any other law that cannot lawfully be excluded. Where Provider's liability for breach of such a guarantee can be limited, it is limited, at Provider's option, to re-supplying the relevant services or paying the cost of having them re-supplied.
 
 
 ## 9. Indemnification

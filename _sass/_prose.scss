@@ -72,6 +72,30 @@
 .prose--legal {
   max-width: 820px;
 
+  // The site reset strips list markers everywhere; a legal document needs
+  // them. Bullets for unordered lists, and numbered lists labelled (a), (b)
+  // as Australian drafting labels the parts of a clause (Markdown "1." lists).
+  ul { list-style: disc; }
+  ul ul { list-style: circle; }
+  ol {
+    counter-reset: legal-part;
+    padding-left: 2.25em;
+  }
+  ol > li {
+    position: relative;
+    counter-increment: legal-part;
+    &::before {
+      content: "(" counter(legal-part, lower-alpha) ")";
+      position: absolute;
+      left: -2.25em;
+    }
+  }
+
+  // Term tables (an agreement's rows, the DPA annexes: the ones whose empty
+  // header row the layout script hides) give the label column room for most
+  // labels on one line. Left to auto layout it shrinks to the longest word.
+  table:has(> thead[hidden]) td:first-child { width: 11.5rem; }
+
   // On mobile, reflow wide tables into one stacked card per row instead of a
   // horizontal-scroll strip that clips the right-hand columns. Each cell sits
   // on its own line, labelled with its column header — the labels are copied
@@ -98,6 +122,9 @@
       border: 0;
 
       & + td { border-top: 1px solid $color-light-grey; }
+    }
+    table:has(> thead[hidden]) td:first-child {
+      width: auto;
     }
 
     // Column label, injected from the header row. Skipped when empty (e.g. the

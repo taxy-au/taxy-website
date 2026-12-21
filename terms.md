@@ -1,9 +1,10 @@
 ---
 layout: legal
-title: "Website terms of use"
+title: "Website Terms of Use"
 heading: "Website Terms of Use"
-description: "The terms governing use of the taxy.au marketing website. Use of the Taxy platform is governed separately by our Cloud Service Agreement."
+description: "The terms governing use of the taxy.au marketing website. Use of our products is governed separately by our Cloud Service Agreement."
 permalink: /terms/
+last_updated: 2026-09-28
 ---
 
 _Last updated: 28 September 2026._

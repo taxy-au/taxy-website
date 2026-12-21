@@ -1,0 +1,65 @@
+# Every legal document on the site, in the order the legal section lists them.
+# The hub at /legal/ (legal/index.html) and the section nav on every legal page
+# (_includes/legal-nav.html) read this list, so adding a document is one entry
+# here (plus its page() call in script/build-legal.mjs).
+#
+#   title        what the hub and the nav call it, in title case
+#   url          the page's URL. Never change a published one: signed and
+#                click-through agreements incorporate /legal/terms/, /legal/dpa/
+#                and /legal/end-user-agreement/ by URL.
+#   group        the hub's section; groups appear in the order first used here
+#   description  one plain sentence on what it is and who it's for. The hub
+#                lists it and the legal layout shows it under the page's title,
+#                so it has to read well in both places. No trailing ", covering
+#                X" clauses, no "The X. It Y." pairs.
+#
+# The hub's "Last updated" date isn't kept here: it reads the page's
+# last_updated, which build-legal.mjs takes from the source's own line.
+#
+# Security (/security/) is not here: it is its own page, the security and trust
+# page, linked from the footer, not part of the legal section.
+
+- title: Iris Cover Page
+  url: /legal/iris-cover-page/
+  group: Agreements
+  description: The terms every practice agrees to when it first connects Iris to the ATO, including the Key Terms and free use of Iris.
+
+- title: Iris Order Form
+  url: /legal/iris-order-form/
+  group: Agreements
+  description: "The terms of a paid Iris subscription: the price per client, the subscription term and how to end it."
+
+- title: Cloud Service Agreement — Standard Terms
+  url: /legal/terms/
+  group: Agreements
+  description: The main contract between Taxy and every practice that uses our products.
+
+- title: Data Processing Agreement
+  url: /legal/dpa/
+  group: Agreements
+  description: How we handle the personal information practices store in our products.
+
+- title: End User Agreement
+  url: /legal/end-user-agreement/
+  group: Agreements
+  description: The terms for practice staff and invited clients who sign in to our products.
+
+- title: Privacy Policy
+  url: /privacy-policy/
+  group: Privacy
+  description: How we collect, use and protect personal information on our website and in our products.
+
+- title: Sub-processors
+  url: /legal/subprocessors/
+  group: Privacy
+  description: The third-party services that process customer data for us, with what each one handles and where.
+
+- title: Website Terms of Use
+  url: /terms/
+  group: This website
+  description: Terms for using the taxy.au website.
+
+- title: Data Attributions
+  url: /legal/attributions/
+  group: This website
+  description: Credits for the public data our products use.
