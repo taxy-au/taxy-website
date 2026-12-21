@@ -24,22 +24,22 @@
 - title: Iris Order Form
   url: /legal/iris-order-form/
   group: Agreements
-  description: "The terms of a paid Iris subscription: the price per client, the 12-month term and how to end it."
+  description: "The terms of a paid Iris subscription: the price per client, the subscription term and how to end it."
 
 - title: Cloud Service Agreement — Standard Terms
   url: /legal/terms/
   group: Agreements
-  description: The main contract between Taxy and every practice that uses Iris or app.taxy.au.
+  description: The main contract between Taxy and every practice that uses our products.
 
 - title: Data Processing Agreement
   url: /legal/dpa/
   group: Agreements
-  description: How we handle the personal information practices store in Iris and app.taxy.au.
+  description: How we handle the personal information practices store in our products.
 
 - title: End User Agreement
   url: /legal/end-user-agreement/
   group: Agreements
-  description: The terms for practice staff and invited clients who sign in to Iris or app.taxy.au.
+  description: The terms for practice staff and invited clients who sign in to our products.
 
 - title: Privacy Policy
   url: /privacy-policy/
@@ -64,4 +64,4 @@
 - title: Data Attributions
   url: /legal/attributions/
   group: This website
-  description: Credits for the public data our products use, from the TPB Public Register and ABN Lookup.
+  description: Credits for the public data our products use.
