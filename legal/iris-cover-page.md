@@ -59,6 +59,7 @@ The key legal terms of this Agreement are as follows:
 | **Increased Cap Amount** | **$100,000** |
 | **Notice Address** | **For Provider:** Level 7, 88 Phillip Street, Sydney NSW 2000, and info@taxy.au<br><br>**For Customer:** The email address of each of Customer's administrators in Iris, and of its billing contact if it has one. |
 | **DPA** | The Taxy Data Processing Agreement, available at [taxy.au/legal/dpa](/legal/dpa/) and incorporated into this Agreement, governs the processing of Personal Data. |
+| **Changes to the Standard Terms** | Modifying Section 8.1 of the Standard Terms, in Sections 8.1.1 and 8.1.2 "this Agreement" means these Framework Terms and every Order Form governed by them, taken together. There is one General Cap Amount and one Increased Cap Amount across all of them, not one for each Order Form, and the General Cap Amount counts the Fees paid or payable under all of those Order Forms. An Order Form changes this only if it says so expressly. |
 
 ## Agreement
 
