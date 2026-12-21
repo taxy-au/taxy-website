@@ -2,13 +2,13 @@
 layout: legal
 title: "Privacy Policy"
 heading: "Privacy Policy"
-description: "How Taxy handles personal information across our website and platform — controller and processor roles, AI sub-processors, data residency and your rights."
+description: "How Taxy handles personal information across our website and products — controller and processor roles, AI sub-processors, data residency and your rights."
 permalink: /privacy-policy/
-last_updated: 2026-11-09
+last_updated: 2026-12-21
 toc: true
 ---
 
-_Last updated: 9 November 2026._
+_Last updated: 21 December 2026._
 
 **Taxy Pty Ltd** (ABN 33 666 815 890) ("Taxy", "we", "us", "our") provides cloud-based tax
 workflow platforms at app.taxy.au and iris.taxy.au. This policy explains how we handle personal information, in line
@@ -22,7 +22,8 @@ their clients and manage tax workflows. We handle personal information in two di
 - **As the entity responsible (controller)** — for information about Firm staff who hold Taxy
   accounts (name, email, login and usage data), people who contact us, and visitors to our website.
 - **On a Firm's behalf (service provider / processor)** — for the client information a Firm and its
-  clients put into Taxy ("Customer Content"), which can include identity details, contact details,
+  clients put into Taxy, or that Taxy retrieves for the Firm from a connected service such as the
+  ATO ("Customer Content"), which can include identity details, contact details,
   financial information, tax file numbers, and supporting documents. The Firm decides what is
   collected and why; we handle it under our agreement with the Firm and only to provide the service.
   **If you are a client of a Firm, contact that Firm first** about your information — they control it,
@@ -40,7 +41,7 @@ cover a Firm's own privacy practices, or third-party sites we link to — those 
 |----------|----------|--------|
 | Account & identity | Name, email, role, password (hashed) | Firm / user at sign-up |
 | Usage & device | Log-in events, in-app activity, IP, browser | Automatically, in use |
-| Customer Content | Client identity, contact, financial data, tax file numbers, documents | Entered by the Firm and its clients |
+| Customer Content | Client identity, contact, financial data, tax file numbers, documents | Entered by the Firm and its clients, or retrieved at the Firm's direction from a connected service such as the ATO |
 | Support & comms | Messages you send us, support-access logs, call recordings | You / our systems |
 | Website | Enquiry-form details, cookies | You / your browser |
 

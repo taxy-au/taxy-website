@@ -2,7 +2,7 @@
 layout: legal
 title: "Cloud Service Agreement — Standard Terms"
 heading: "Cloud Service Agreement — Standard Terms"
-description: "Taxy's Cloud Service Agreement Standard Terms (v2.1, AU), governing use of the Taxy platform."
+description: "Taxy's Cloud Service Agreement Standard Terms (v2.1, AU), governing use of our products."
 permalink: /legal/terms/
 last_updated: 2026-12-21
 toc: true

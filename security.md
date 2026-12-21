@@ -4,12 +4,12 @@ title: "Security"
 heading: "Security at Taxy"
 description: "How Taxy protects your clients' data — Australian data residency, encryption in transit and at rest, MFA and limited access, and our ISMS."
 permalink: /security/
-last_updated: 2026-11-09
+last_updated: 2026-12-21
 subtitle: "Where your clients' data is stored and how we protect it."
 legal_nav: false
 ---
 
-_Last updated: 9 November 2026._
+_Last updated: 21 December 2026._
 
 Taxy holds some of the most sensitive information your practice has: your clients' identities,
 their finances, their tax affairs. Here's how we look after it.
@@ -24,7 +24,7 @@ handles, and our [Privacy Policy](/privacy-policy/) explains how we manage it.
 Your data is encrypted while it travels and while it sits on disk.
 
 ## Who can get to your data
-Day to day, no one at Taxy can reach the systems your data is stored in. The accounts we use for
+Day to day, no one at Taxy can reach the Google Cloud systems your data is stored in. The accounts we use for
 email and everyday work have no path to them; getting in takes a separate, tightly controlled account
 secured with a physical security key — not a password, so there's nothing to phish. Every sign-in
 raises an alert, access is limited to what the job needs, and it's all logged.

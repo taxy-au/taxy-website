@@ -121,7 +121,7 @@ function page(src, dst, permalink, title, heading, desc, opts = {}) {
 try {
   page("privacy-policy.md", "privacy-policy.md", "/privacy-policy/",
     "Privacy Policy", "Privacy Policy",
-    "How Taxy handles personal information across our website and platform — controller and processor roles, AI sub-processors, data residency and your rights.",
+    "How Taxy handles personal information across our website and products — controller and processor roles, AI sub-processors, data residency and your rights.",
     { toc: true });
 
   page("security.md", "security.md", "/security/",
@@ -133,7 +133,7 @@ try {
 
   page("website-terms-of-use.md", "terms.md", "/terms/",
     "Website Terms of Use", "Website Terms of Use",
-    "The terms governing use of the taxy.au marketing website. Use of the Taxy platform is governed separately by our Cloud Service Agreement.");
+    "The terms governing use of the taxy.au marketing website. Use of our products is governed separately by our Cloud Service Agreement.");
 
   page("iris-cover-page.md", "legal/iris-cover-page.md", "/legal/iris-cover-page/",
     "Iris Cover Page", "Iris Cover Page",
@@ -157,12 +157,12 @@ try {
   page("standard-terms.md", "legal/terms.md", "/legal/terms/",
     // A no-break space keeps the dash at the end of the title's first line.
     "Cloud Service Agreement — Standard Terms", "Cloud Service Agreement\u00a0— Standard Terms",
-    "Taxy's Cloud Service Agreement Standard Terms (v2.1, AU), governing use of the Taxy platform.",
+    "Taxy's Cloud Service Agreement Standard Terms (v2.1, AU), governing use of our products.",
     { toc: true });
 
   page("end-user-agreement.md", "legal/end-user-agreement.md", "/legal/end-user-agreement/",
     "End User Agreement", "End User Agreement",
-    "The agreement for everyone who logs in to app.taxy.au and iris.taxy.au — firm staff and invited clients — covering acceptable use and account security.",
+    "The agreement for everyone who logs in to our products — firm staff and invited clients — covering acceptable use and account security.",
     { toc: true });
 
   page("dpa.md", "legal/dpa.md", "/legal/dpa/",
@@ -172,7 +172,7 @@ try {
 
   page("subprocessors.md", "legal/subprocessors.md", "/legal/subprocessors/",
     "Sub-processors", "Sub-processors",
-    "The sub-processors Taxy engages to provide the Taxy platform, the customer data each processes, and their locations.");
+    "The sub-processors Taxy engages to provide our products, the customer data each processes, and their locations.");
 
   page("data-attributions.md", "legal/attributions.md", "/legal/attributions/",
     "Data Attributions", "Data Attributions",
